@@ -3,7 +3,7 @@
 
 ## Hi There! 👋
 
-I'm Kurt — half creative, half analyst, fully wired for data, ML, and AI.
+I'm Kurt — right brain in Figma, left brain in Python, both wired for data, ML, and AI.
 
 - 🎓 IT Student @ Polytechnic University of the Philippines
 - 📊 Building dashboards and working with data pipelines
@@ -20,4 +20,4 @@ I'm Kurt — half creative, half analyst, fully wired for data, ML, and AI.
 
 ## 🌐 Connect
 
-[LinkedIn](#) · [Portfolio](#) · [Email](#)
+[LinkedIn](https://www.linkedin.com/in/kurtcruz) · [Email](mailto:kurtcruz.contact@gmail.com)
