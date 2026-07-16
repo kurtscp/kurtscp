@@ -1,16 +1,13 @@
-<!-- Optional banner image -->
-<!-- ![banner](assets/banner.png) -->
-
-## Hi There! 👋
+## Mabuhey 👋
 
 [![LinkedIn](https://img.shields.io/badge/-kurtcruz-0A66C2?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/kurtcruz) [![Gmail](https://img.shields.io/badge/-kurtcruz.contact%40gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:kurtcruz.contact@gmail.com)
 
 I'm Kurt — right brain in Adobe, left brain in VSCode, both wired for data, ML, and AI.
 
-- 🎓 IT Student @ Polytechnic University of the Philippines
-- 📊 Building dashboards and working with data pipelines
-- 🌱 Active in Google, AWS, and Python developer communities
-- 🤝 Always down to connect at tech meetups, hackathons, and conferences
+- IT Student @ Polytechnic University of the Philippines
+- Building dashboards and working with data pipelines
+- Active in Google, AWS, and Python developer communities
+- Always down to connect at tech meetups, hackathons, and conferences
 
 ## 🛠 Tech Stack
 
