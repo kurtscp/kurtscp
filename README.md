@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/-kurtcruz-0A66C2?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/kurtcruz) [![Gmail](https://img.shields.io/badge/-kurtcruz.contact%40gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:kurtcruz.contact@gmail.com)
 
-I'm Kurt. Right brain for Adobe, left brain for VSCode.
+I'm Kurt. Right brain for Adobe. Left brain for VSCode.
 
 - IT Student @ Polytechnic University of the Philippines
 - Building dashboards and working with data pipelines
