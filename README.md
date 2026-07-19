@@ -5,8 +5,7 @@
 I'm Kurt. Right brain for Adobe. Left brain for VSCode.
 
 - IT Student @ Polytechnic University of the Philippines
-- Building dashboards and working with data pipelines
-- Proficient in Data, Machine Learning, AI
+- Immersed in Data, Machine Learning, AI, Cloud Computing
 - Active in Google, AWS, and Python developer communities
 
 
